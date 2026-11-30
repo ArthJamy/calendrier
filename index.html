@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1b3e">
+<title>Calendrier de l'Avent</title>
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="neige" aria-hidden="true"></canvas>
+
+<header class="entete">
+  <h1>Calendrier de l'Avent</h1>
+  <p id="sous-titre">Une surprise par jour...</p>
+  <p class="date" id="date-locale"></p>
+</header>
+
+<main>
+  <ol class="grille" id="grille"></ol>
+</main>
+
+<!-- Déco : chaque image est facultative, si le fichier n'existe pas elle disparaît -->
+<footer class="stickers" aria-hidden="true">
+  <img src="img/alsace.webp" alt="" onerror="this.remove()">
+  <img src="img/linkinpark.webp" alt="" onerror="this.remove()">
+  <img src="img/armee-air.webp" alt="" onerror="this.remove()">
+  <img src="img/winnie.webp" alt="" onerror="this.remove()">
+  <img src="img/pates.webp" alt="" onerror="this.remove()">
+  <img src="img/marvel.webp" alt="" onerror="this.remove()">
+  <img src="img/funko.webp" alt="" onerror="this.remove()">
+</footer>
+
+<p class="toast" id="toast" role="status"></p>
+
+<dialog id="visionneuse">
+  <img id="vue-img" alt="">
+  <p id="vue-legende"></p>
+  <small>Touche l'écran pour fermer</small>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
