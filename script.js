@@ -9,7 +9,7 @@ const LEGENDES = [                   // texte sous la photo agrandie (jours 1 à
   "😂", "Magnifique bonnet", "Petit hommage 🐶", "J'ai pas la ref",
   "Trop chou ☺️", "En train d'espérer le retour de l'Empire romain", "Quelle équipe !", "(Image ne datant pas du 11 septembre)",
   "Avec papi mamie !", "Rien à faire qu'on m'ait perdu visiblement...", "Tu n'as pas l'air sereine", "Avec Alain !",
-  "Emma qui n'a pas l'air traumatisée de ne rien manger de ce qu'elle a trouvé (aucun commentaire sur Louna une fois de plus...)", "Avant-dernière surprise", "Tonton Phiphi", "Joyeux Noël !! ❤️"
+  "La chaleur australienne te fait relativiser la chaleur du défilé ?", "Une photo de nous 3 😊", "Tonton Phiphi", "Joyeux Noël !! ❤️"
 ];
 /* =================================================== */
 
